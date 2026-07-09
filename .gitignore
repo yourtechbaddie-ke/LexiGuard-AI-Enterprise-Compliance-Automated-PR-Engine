@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+.pre-commit-config.yaml
+.crewai/
