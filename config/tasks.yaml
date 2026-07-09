@@ -1,0 +1,25 @@
+document_analysis_task:
+  description: >
+    Analyze the company document provided in the kickoff inputs.
+    Identify and extract critical deadlines or compliance milestones, operational liabilities, 
+    and key content summaries that are completely safe for public release.
+  expected_output: A structured breakdown containing milestones, risk evaluation, and a public-safe summary.
+  agent: legal_compliance_officer
+
+pr_campaign_generation_task:
+  description: >
+    Review the public-safe summary from the document analysis. Craft a synchronized 
+    corporate announcement optimized across three channels:
+    - LinkedIn: Professional tone, detailed context, industry hashtags.
+    - X (Twitter): Punchy, short-form hook (under 280 chars), high readability.
+    - Threads: Conversational, community-focused tone, narrative format.
+  expected_output: A compiled group of tailored media posts matching LinkedIn, X, and Threads requirements.
+  agent: corporate_communications_director
+
+synchronized_distribution_task:
+  description: >
+    Take the finalized channel copy and execute a collective automation blast. 
+    Use the Multi-Channel Social Poster Tool to broadcast the contents to LinkedIn, X, and Threads simultaneously.
+    Log all network response statuses and return a centralized deployment report.
+  expected_output: A status log detailing successful deployment or failure codes across all three social APIs.
+  agent: social_media_engineer
